@@ -1,0 +1,12 @@
+.venv_fresh/
+venv/
+.venv/
+node_modules/
+.next/
+__pycache__/
+.env
+*.pt
+backend/outputs/
+backend/uploads/
+backend/uploads/tmp/
+backend/tmp/
